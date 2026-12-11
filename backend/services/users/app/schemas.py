@@ -1,0 +1,2 @@
+class ProfileUpdate:
+    pass
